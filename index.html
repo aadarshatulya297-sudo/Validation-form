@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Lakeside Cycles</title>
+  <meta name="description" content="Get in touch with Lakeside Cycles about a repair, a booking or a bicycle in the shop. A practice form that sends nothing.">
+  <meta name="theme-color" content="#f7f7fc">
+  <link rel="icon" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the form</a>
+  <header class="site-head">
+    <a class="brand" href="#main" aria-label="Lakeside Cycles home">
+      <span class="brand-mark" aria-hidden="true"><span></span><span></span></span>
+      <span>Lakeside <b>Cycles</b></span>
+    </a>
+    <span class="header-note"><span class="status-dot" aria-hidden="true"></span> Here to help you ride</span>
+  </header>
+
+  <main id="main" class="page">
+    <div class="eyebrow"><span></span> GET IN TOUCH</div>
+    <section class="contact-card" aria-labelledby="page-title">
+      <aside class="intro-panel">
+        <div class="panel-orbit orbit-one" aria-hidden="true"></div>
+        <div class="panel-orbit orbit-two" aria-hidden="true"></div>
+        <div class="panel-content">
+          <p class="panel-kicker">WE’RE ALL EARS</p>
+          <h1 id="page-title">Let’s get you<br>back <em>out there.</em></h1>
+          <p class="panel-copy">A question about a repair, a booking or a bicycle in the shop? Tell us what’s on your mind.</p>
+          <div class="illustration" aria-hidden="true">
+            <div class="illustration-circle"></div>
+            <div class="mail-card"><span class="mail-flap"></span><span class="mail-line line-one"></span><span class="mail-line line-two"></span></div>
+            <span class="spark spark-one">✳</span><span class="spark spark-two">✦</span>
+          </div>
+          <div class="response-note"><span class="clock-icon" aria-hidden="true">◷</span><span><b>We’ll be in touch</b><small>Usually within two working days</small></span></div>
+        </div>
+        <span class="panel-decoration" aria-hidden="true">LC</span>
+      </aside>
+
+      <div class="form-panel">
+        <div class="form-heading">
+          <p class="form-kicker">CONTACT FORM</p>
+          <h2>Send us a message</h2>
+          <p class="intro">Fill in the details below and our team will get back to you.</p>
+        </div>
+
+        <div id="error-summary" class="error-summary" tabindex="-1" hidden>
+          <h2 id="error-summary-title">There is a problem</h2>
+          <ul id="error-list"></ul>
+        </div>
+
+        <form id="contact" class="contact" novalidate>
+          <div class="field">
+            <label for="name">Your name <span aria-hidden="true">*</span></label>
+            <p id="name-error" class="error"></p>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="e.g. Alex Morgan" required aria-describedby="name-error">
+          </div>
+
+          <div class="field">
+            <label for="email">Email address <span aria-hidden="true">*</span></label>
+            <p id="email-hint" class="hint">We’ll only use this to reply to you.</p>
+            <p id="email-error" class="error"></p>
+            <input id="email" name="email" type="email" autocomplete="email" spellcheck="false" placeholder="you@example.com" required aria-describedby="email-hint email-error">
+          </div>
+
+          <div class="field">
+            <label for="subject">What can we help with? <span aria-hidden="true">*</span></label>
+            <p id="subject-error" class="error"></p>
+            <select id="subject" name="subject" required aria-describedby="subject-error">
+              <option value="">Choose a topic</option>
+              <option value="repair">A repair or a service</option>
+              <option value="booking">A booking</option>
+              <option value="shop">Something in the shop</option>
+              <option value="other">Something else</option>
+            </select>
+          </div>
+
+          <div class="field message-field">
+            <label for="message">Your message <span aria-hidden="true">*</span></label>
+            <p id="message-hint" class="hint">Give us a few details so we can help. 20–1000 characters.</p>
+            <p id="message-error" class="error"></p>
+            <textarea id="message" name="message" rows="5" maxlength="1200" placeholder="Tell us a little more about what you need…" required aria-describedby="message-hint message-error message-count"></textarea>
+            <p id="message-count" class="count" data-over="false">1000 characters left</p>
+          </div>
+
+          <button type="submit"><span>Send message</span><span class="button-arrow" aria-hidden="true">↗</span></button>
+          <p class="privacy-note"><span aria-hidden="true">✳</span> Your details stay private. This demo form does not send data.</p>
+        </form>
+
+        <div id="sent" class="sent" tabindex="-1" hidden>
+          <div class="success-mark" aria-hidden="true">✓</div>
+          <p class="form-kicker">MESSAGE READY</p>
+          <h2>Thanks for reaching out!</h2>
+          <p id="sent-text"></p>
+          <button type="button" id="write-again" class="link-button">Write another message <span aria-hidden="true">↗</span></button>
+        </div>
+      </div>
+    </section>
+    <p id="announce" class="visually-hidden" aria-live="polite"></p>
+    <p class="demo-caption">A friendly little corner for your questions. <span>Made for every rider.</span></p>
+  </main>
+
+  <footer class="site-foot">
+    <span>© Lakeside Cycles</span><span>3 Lake Road · A practice project</span>
+  </footer>
+  <p id="todo-note" class="todo-note" hidden></p>
+</body>
+</html>
